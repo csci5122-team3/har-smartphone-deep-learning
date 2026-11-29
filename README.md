@@ -3,6 +3,8 @@
 **CSCI 5122 Neural Networks & Deep Learning · Final Project · Team 3 · University of Colorado Boulder**
 Supritha Kulkarni · Ramu Kambala · Sai Aravind Nelluri
 
+🌐 **Project website:** https://team3-har-website.vercel.app
+
 We recognize six everyday activities (walking, walking upstairs, walking downstairs, sitting, standing, laying) from a waist-worn smartphone's accelerometer and gyroscope. We compare a feed-forward ANN, a 1D-CNN, LSTM and GRU networks, plus two blended designs, in TensorFlow/Keras. Every reported number is measured on **9 people the models never saw**.
 
 ## Key results
@@ -90,8 +92,8 @@ python scripts/run_all.py 3 4 5      # only some steps (later steps need earlier
 
 **Google Colab:**
 ```python
-!git clone https://github.com/<your-username>/<repo-name>.git
-%cd <repo-name>
+!git clone https://github.com/csci5122-team3/har-smartphone-deep-learning.git
+%cd har-smartphone-deep-learning
 !pip install -q -r requirements.txt
 !python scripts/run_all.py
 ```
