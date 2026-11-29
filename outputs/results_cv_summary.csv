@@ -1,0 +1,8 @@
+model,cv_acc_mean,cv_acc_std,cv_F1_mean,cv_F1_std,median_best_epoch
+ANN (561 engineered features),0.9159,0.0682,0.9141,0.0685,3.0
+ANN (raw signals),0.909,0.0646,0.9105,0.0659,5.5
+1D-CNN,0.9201,0.0659,0.9223,0.0663,2.5
+LSTM,0.8909,0.134,0.8804,0.1579,3.5
+GRU,0.9149,0.072,0.9178,0.0716,5.0
+CNN-GRU (blended),0.9185,0.0704,0.9198,0.0722,5.5
+Hybrid (1D-CNN raw + ANN 561 features),0.9278,0.0576,0.9293,0.0574,3.5

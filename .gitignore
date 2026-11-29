@@ -1,0 +1,20 @@
+# raw UCI download and parsed cache (re-created by scripts/01_prepare_data.py)
+data/raw/
+
+# trained model files and intermediate predictions (re-created by scripts/03_round2_cv.py)
+outputs/models/
+outputs/predictions_round2.npz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+~$*.pptx

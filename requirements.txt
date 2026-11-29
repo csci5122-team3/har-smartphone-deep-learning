@@ -1,0 +1,8 @@
+# Tested with TensorFlow 2.21.0 (Google Colab, T4 GPU) and Python 3.12
+tensorflow==2.21.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+pydot>=3.0          # architecture diagrams (also needs the Graphviz system package)
