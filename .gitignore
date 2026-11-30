@@ -18,3 +18,7 @@ venv/
 .idea/
 .DS_Store
 ~$*.pptx
+
+# personal presentation files (kept out of the repo)
+docs/
+*.pptx

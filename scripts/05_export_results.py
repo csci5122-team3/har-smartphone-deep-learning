@@ -1,5 +1,5 @@
 """Step 5 (Milestone 3) — architecture diagrams + model summaries, and one results.json with every reported number
-(used by the website and the slides).
+(used by the website).
 
 Requires the outputs of steps 1-4.
 Run:  python scripts/05_export_results.py

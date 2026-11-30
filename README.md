@@ -60,12 +60,10 @@ The Hybrid and the engineered-feature ANN are tied within seed noise.
 │   ├── README.md
 │   ├── raw/                         # UCI download (git-ignored, created automatically)
 │   └── processed/har_clean_splits.npz   # normalized, person-split windows (Round 1 split)
-├── outputs/                         # results from our Colab run (T4 GPU)
-│   ├── results.json                 # every reported number
-│   ├── results_*.csv                # per-seed, per-fold and summary tables
-│   └── figures/                     # EDA, learning curves, confusion matrices, comparisons, architectures
-└── docs/
-    └── Team3_HAR_Presentation.pptx  # 15-minute class presentation
+└── outputs/                         # results from our Colab run (T4 GPU)
+    ├── results.json                 # every reported number
+    ├── results_*.csv                # per-seed, per-fold and summary tables
+    └── figures/                     # EDA, learning curves, confusion matrices, comparisons, architectures
 ```
 
 ## Setup
