@@ -1,5 +1,5 @@
 """Step 2 (Milestone 2, Round 1) — train the five core networks with early stopping on a 5-person validation set,
-3 seeds each, learning curves, then ONE test on the 9 unseen people.
+3 seeds each, learning curves, then an evaluation on the 9 unseen people (the first of two; see step 3).
 
 Round 1 showed that 5 validation people over-estimate accuracy and mis-rank models; Round 2 (step 3) fixes that.
 
@@ -60,7 +60,7 @@ def main():
     with open(config.OUTPUT_DIR / "history_round1.json", "w") as f:
         json.dump({k: {m: [float(v) for v in vals] for m, vals in h.items()} for k, h in histories.items()}, f)
 
-    # ---------------- ONE-TIME TEST on the 9 unseen people (no tuning after this) ----------------
+    # ---------------- Round 1 test on the 9 unseen people (nothing is tuned on these scores) ----------------
     test_rows, preds = [], {}
     for kind in config.ROUND1_MODELS:
         _, _, c = data_for(kind)

@@ -116,7 +116,8 @@ python scripts/run_all.py 3 4 5      # only some steps (later steps need earlier
 4. **Round 1.** A 5-person validation set suggested 96–99% accuracy, but the test gave 90–93%, and GRU fell from 1st to 3rd.
 5. **Round 2.** We used 4-fold GroupKFold over the 21 training people.
    * The model with the best CV macro-F1 was selected.
-   * Every model was retrained on all 21 people for max(5, median best CV epoch) epochs, then tested once.
+   * Every model was retrained on all 21 people for max(5, median best CV epoch) epochs, then evaluated on the 9 test people.
+   * **How the test people were used:** they were never used to train, tune or select a model, and were evaluated twice, at the end of Round 1 and at the end of Round 2. The Round 1 result is what showed the 5-person validation set was unreliable, and the two blended designs (CNN-GRU and Hybrid) were added in Round 2 after we had seen it, so the Round 2 test numbers are not completely blind; we report both rounds for that reason.
 6. **Experiments.** These are analysis only and do not affect model selection.
    * **Sensors:** accelerometer only, gyroscope only, or both.
    * **Window length:** 0.64, 1.28, 1.92 or 2.56 s.

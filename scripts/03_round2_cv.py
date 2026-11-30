@@ -1,7 +1,8 @@
 """Step 3 (Milestone 2, Round 2) — model selection by 4-fold PERSON-WISE cross-validation on the 21 training people,
-then retrain every candidate on all 21 people (epochs fixed from CV) and test ONCE on the 9 unseen people.
+then retrain every candidate on all 21 people (epochs fixed from CV) and evaluate on the 9 unseen people.
 
-The 9 test people are never used for selection. The CV winner is the final model.
+The 9 test people are never used for selection. The CV winner is the final model. This is the second evaluation on the
+test people (the first was at the end of Round 1), so we report both rounds.
 
 Run:  python scripts/03_round2_cv.py
 """
@@ -53,7 +54,7 @@ def main():
     cv_df.to_csv(config.OUTPUT_DIR / "results_cv_by_fold.csv", index=False)
     cv_summary.to_csv(config.OUTPUT_DIR / "results_cv_summary.csv")
 
-    # ---------------- final retrain on all 21 people, ONE test on 9 unseen people ----------------
+    # ---------------- final retrain on all 21 people, evaluate on the 9 unseen people ----------------
     mu, sd = data.channel_stats(X); fmu, fsd = data.feature_stats(F)                  # train-only stats
     XA, XT = data.standardize(X, mu, sd), data.standardize(X_te, mu, sd)
     FA, FT = data.standardize(F, fmu, fsd), data.standardize(F_te, fmu, fsd)
